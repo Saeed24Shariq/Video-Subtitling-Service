@@ -186,6 +186,3 @@ Open terminal windows for each step:
     "filePath": null
   }
   ```
-# Video-Subtitling-Service
-# Video-Subtitling-Service
-# Video-Subtitling-Service
