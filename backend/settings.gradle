@@ -1,0 +1,5 @@
+rootProject.name = 'subtite_service'
+
+include 'proto'
+include 'whisper-service'
+include 'ffmpeg'

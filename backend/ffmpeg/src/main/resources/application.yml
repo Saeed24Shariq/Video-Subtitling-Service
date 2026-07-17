@@ -1,0 +1,18 @@
+ffmpeg:
+  audioOutputPath: "./../output/audio/"
+  videoOutputPath: "./../output/video/"
+
+server:
+  port: 8082
+spring:
+  servlet:
+    multipart:
+      max-file-size: 500MB
+      max-request-size: 500MB
+resilience4j:
+  thread-pool-bulkhead:
+    instances:
+      extract-audio:
+        core-thread-pool-size: 4
+        max-thread-pool-size: 8
+        queue-capacity: 20

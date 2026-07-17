@@ -1,0 +1,31 @@
+syntax="proto3";
+
+package media;
+
+option java_multiple_files = true;
+option java_package = "com.media.proto";
+option java_outer_classname = "MeidaProto";
+
+enum Status {
+  PENDING = 0;
+  COMPLETED = 1;
+  FAILED = 2;
+}
+// Transcode Request
+message TranscribeRequest{
+  string filePath = 2;
+  Status status = 3;
+}
+
+// Transcode Response
+message TranscribeResponse {
+  string filePath = 2;
+  string transcodedTextFilePath = 3;
+  Status status = 4;
+  string message = 5;
+}
+
+// services
+service MediaService{
+  rpc TranscribeFile (TranscribeRequest) returns (TranscribeResponse) {};
+}

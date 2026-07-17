@@ -1,0 +1,11 @@
+whisper:
+  cli: "/home/ghaznix/Desktop/whisper cpp/whisper.cpp/build/bin/whisper-cli"
+  model: "/home/ghaznix/Desktop/whisper cpp/whisper.cpp/models/ggml-tiny.en.bin"
+  output: "./../output/text/"
+
+server:
+  port: 8081
+
+grpc:
+  server:
+    port: 9091

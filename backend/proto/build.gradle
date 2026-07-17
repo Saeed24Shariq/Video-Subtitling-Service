@@ -1,0 +1,51 @@
+plugins {
+    id 'java'
+    id 'io.spring.dependency-management' version '1.1.7'
+    id 'com.netflix.dgs.codegen' version '8.3.0'
+    id 'org.graalvm.buildtools.native' version '1.1.1'
+    id 'com.google.protobuf' version '0.9.6'
+    id 'org.asciidoctor.jvm.convert' version '4.0.5'
+}
+
+group = 'com.media'
+version = '0.0.1-SNAPSHOT'
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    testImplementation platform('org.junit:junit-bom:6.0.0')
+    testImplementation 'org.junit.jupiter:junit-jupiter'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+    implementation "com.google.protobuf:protobuf-java:4.32.0"
+    implementation "net.devh:grpc-server-spring-boot-starter:3.1.0.RELEASE"
+    implementation "io.grpc:grpc-protobuf:1.74.0"
+    implementation "io.grpc:grpc-stub:1.74.0"
+    implementation "io.grpc:grpc-netty-shaded:1.74.0"
+    compileOnly "org.apache.tomcat:annotations-api:6.0.53"
+}
+
+test {
+    useJUnitPlatform()
+}
+
+protobuf {
+    protoc {
+        artifact = "com.google.protobuf:protoc:4.32.0"
+    }
+
+    plugins {
+        grpc {
+            artifact = "io.grpc:protoc-gen-grpc-java:1.74.0"
+        }
+    }
+
+    generateProtoTasks {
+        all().each { task ->
+            task.plugins {
+                grpc {}
+            }
+        }
+    }
+}

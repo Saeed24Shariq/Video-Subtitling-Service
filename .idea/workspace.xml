@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="b6b5e767-0271-46c5-abf8-dbec4a4eb0e2" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/backend/ffmpeg/src/main/java/com/media/ffmpeg/FFmpegApplication.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/ffmpeg/src/main/java/com/media/ffmpeg/config/FFmpegConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/ffmpeg/src/main/java/com/media/ffmpeg/config/WebscoketConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/ffmpeg/src/main/java/com/media/ffmpeg/controller/FFmpegController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/ffmpeg/src/main/java/com/media/ffmpeg/dto/MediaRequestDto.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/ffmpeg/src/main/java/com/media/ffmpeg/dto/MediaResponseDto.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/ffmpeg/src/main/java/com/media/ffmpeg/dto/ProgressMessage.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/ffmpeg/src/main/java/com/media/ffmpeg/grpc/FFmpegGrpcClientService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/ffmpeg/src/main/java/com/media/ffmpeg/service/FFmpegService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/ffmpeg/src/main/java/com/media/ffmpeg/util/Status.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/ffmpeg/src/main/resources/application.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/whisper-service/src/main/java/com/media/whisper/dto/AudioFile.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/whisper-service/src/main/java/com/media/whisper/grpc/WhisperGrpcServerService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/build.gradle" beforeDir="false" afterPath="$PROJECT_DIR$/backend/build.gradle" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/compose.yaml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/proto/build.gradle" beforeDir="false" afterPath="$PROJECT_DIR$/backend/proto/build.gradle" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/proto/src/main/media.proto" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/settings.gradle" beforeDir="false" afterPath="$PROJECT_DIR$/backend/settings.gradle" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/whisper-service/build.gradle" beforeDir="false" afterPath="$PROJECT_DIR$/backend/whisper-service/build.gradle" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/whisper-service/src/main/java/com/media/whisper/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/whisper-service/src/main/java/com/media/whisper/WhisperApplication.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/whisper-service/src/main/java/com/media/whisper/config/WhisperConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/whisper-service/src/main/java/com/media/whisper/config/WhisperConfig.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/whisper-service/src/main/java/com/media/whisper/controller/WhisperController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/whisper-service/src/main/java/com/media/whisper/dto/SpeechToTextRequest.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/whisper-service/src/main/java/com/media/whisper/dto/SpeechToTextResponse.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/whisper-service/src/main/java/com/media/whisper/service/SpeechToTextService.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/whisper-service/src/main/java/com/media/whisper/service/SpeechToTextService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/whisper-service/src/main/resources/application.yml" beforeDir="false" afterPath="$PROJECT_DIR$/backend/whisper-service/src/main/resources/application.yml" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ExternalProjectsData">
+    <projectState path="$PROJECT_DIR$">
+      <ProjectState />
+    </projectState>
+  </component>
+  <component name="ExternalProjectsManager">
+    <system id="GRADLE">
+      <state>
+        <task path="$PROJECT_DIR$">
+          <activation />
+        </task>
+        <projects_view />
+      </state>
+    </system>
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Enum" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/backend" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 8,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3GBmxStq79fwS1ltBniJ5cmHRlI" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Gradle.subtite_service [:whisper-service:com.media.whisper.Main.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.subtite_service [dependencies].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.subtite_service.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/home/ghaznix/IdeaProjects/subtite_service&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;onboarding.tips.debug.path&quot;: &quot;/home/ghaznix/IdeaProjects/subtite_service/jobstatus/src/main/java/com/media/Main.java&quot;,
+    &quot;run.configurations.included.in.services&quot;: &quot;true&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;project.propVCSSupport.DirectoryMappings&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/proto/src/main" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Gradle.subtite_service [dependencies]">
+    <configuration name="subtite_service [dependencies]" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
+      <ExternalSystemSettings>
+        <option name="executionName" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$" />
+        <option name="externalSystemIdString" value="GRADLE" />
+        <option name="scriptParameters" />
+        <option name="taskDescriptions">
+          <list />
+        </option>
+        <option name="taskNames">
+          <list>
+            <option value="dependencies" />
+          </list>
+        </option>
+        <option name="vmOptions" />
+      </ExternalSystemSettings>
+      <ExternalSystemDebugServerProcess>true</ExternalSystemDebugServerProcess>
+      <ExternalSystemReattachDebugProcess>true</ExternalSystemReattachDebugProcess>
+      <ExternalSystemDebugDisabled>false</ExternalSystemDebugDisabled>
+      <DebugAllEnabled>false</DebugAllEnabled>
+      <RunAsTest>false</RunAsTest>
+      <GradleProfilingDisabled>false</GradleProfilingDisabled>
+      <GradleCoverageDisabled>false</GradleCoverageDisabled>
+      <method v="2" />
+    </configuration>
+    <configuration default="true" type="JetRunConfigurationType">
+      <module name="subtite_service" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="FFmpegApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="subtite_service.ffmpeg.main" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.media.ffmpeg.FFmpegApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Main" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="subtite_service.whisper-service.main" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.media.whisper.Main" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="WhisperApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="subtite_service.whisper-service.main" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.media.whisper.WhisperApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Gradle.subtite_service [dependencies]" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-37e91769500f-intellij.indexing.shared.core-IU-261.26222.65" />
+        <option value="bundled-js-predefined-d6986cc7102b-31caf2ab9e3c-JavaScript-IU-261.26222.65" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="b6b5e767-0271-46c5-abf8-dbec4a4eb0e2" name="Changes" comment="" />
+      <created>1783453587136</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1783453587136</updated>
+      <workItem from="1783453588523" duration="2815000" />
+      <workItem from="1783526035969" duration="3130000" />
+      <workItem from="1783532949357" duration="19985000" />
+      <workItem from="1783667790114" duration="261000" />
+      <workItem from="1783668068986" duration="2022000" />
+      <workItem from="1783754624711" duration="78154000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/proto/src/main/java/com/media/proto/Main.java</url>
+          <line>13</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/ffmpeg/src/main/java/com/media/Main.java</url>
+          <line>13</line>
+          <option name="timeStamp" value="3" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+  <component name="XSLT-Support.FileAssociations.UIState">
+    <expand />
+    <select />
+  </component>
+</project>
